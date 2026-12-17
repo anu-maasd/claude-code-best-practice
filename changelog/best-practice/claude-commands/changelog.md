@@ -1867,3 +1867,162 @@ _No frontmatter or command drift (20 frontmatter fields, 97 built-in commands st
 | 1 | LOW | Changed Argument | `/help` — v2.1.326 changelog adds `/help <command>` for per-command help; official docs table not yet updated | ✋ ON HOLD (recurring from 2026-11-18 — official docs still do not reflect this change) |
 
 _No frontmatter or command drift (20 frontmatter fields, 97 built-in commands still in sync). Version badge date bumped 2026-11-28 → 2026-11-29._
+
+---
+
+## [2026-11-30 11:05 AM PKT] Claude Code v2.1.332
+
+| # | Priority | Type | Action | Status |
+|---|----------|------|--------|--------|
+| 1 | HIGH | New Command | Add `/plugin-authoring` to Extensions tag — Load the reference Claude works from to write a mod; skill from a built-in plugin, can be turned off in `/plugin`; requires v2.1.287+ (count 97 → 98) | ✅ COMPLETE (added as #50 in Extensions tag; downstream rows 50–97 renumbered 51–98; count heading updated 97 → 98) |
+| 2 | LOW | Changed Argument | `/help` — v2.1.326 changelog adds `/help <command>` for per-command help; official docs table not yet updated | ✋ ON HOLD (recurring from 2026-11-18 — official docs still do not reflect this change) |
+
+## [2026-12-01 11:05 AM PKT] Claude Code v2.1.333
+
+No priority action items — report is fully in sync with official documentation (20 frontmatter fields, 98 built-in commands). Version badge bumped v2.1.332 → v2.1.333.
+
+---
+
+## [2026-12-02 11:04 AM PKT] Claude Code v2.1.334
+
+| # | Priority | Type | Action | Status |
+|---|----------|------|--------|--------|
+| 1 | LOW | Changed Argument | `/help` — v2.1.326 changelog adds `/help <command>` for per-command help; official docs table not yet updated | ✋ ON HOLD (recurring from 2026-11-18 — official docs still do not reflect this change) |
+
+_No frontmatter or command drift (20 frontmatter fields, 98 built-in commands still in sync). Version badge bumped v2.1.333 → v2.1.334._
+
+---
+
+## [2026-12-03 11:05 AM PKT] Claude Code v2.1.335
+
+| # | Priority | Type | Action | Status |
+|---|----------|------|--------|--------|
+| 1 | HIGH | New Command | Add `/access` to Auth tag — open a read-only list of the verification programs your account is in, such as the Cyber Verification Program; count updated 98 → 99 | ✅ COMPLETE (added as #1 in Auth tag; all rows renumbered 1–98 → 2–99; count heading updated → 99) |
+| 2 | MED | Changed Description | Update `/desktop` — platform restriction "macOS or x64 Windows" is out of date; ARM Windows (v2.1.334) and Linux desktop (v2.1.335) now supported | ✅ COMPLETE (replaced platform-specific text with requirements doc link at #72 in Remote tag) |
+| 3 | MED | Changed Description | Update `/mcp` — argument syntax changed from `[reconnect (<server>\|all)\|enable\|disable [...]]` to `[(reconnect\|enable\|disable) (<server>\|all)]`; description reworded per official docs | ✅ COMPLETE (signature and description updated at #49 in Extensions tag) |
+| 4 | MED | Changed Description | Update `/focus` — official docs dropped subagent-count detail, background-task-notification collapse detail, and VS Code extension toggle note | ✅ COMPLETE (description updated at #12 in Config tag) |
+| 5 | LOW | Changed Argument | `/help` — v2.1.326 changelog adds `/help <command>` for per-command help; official docs table not yet updated | ✋ ON HOLD (recurring from 2026-11-18 — official docs still do not reflect this change) |
+
+---
+
+## [2026-12-04 11:04 AM PKT] Claude Code v2.1.336
+
+| # | Priority | Type | Action | Status |
+|---|----------|------|--------|--------|
+| 1 | LOW | Changed Argument | `/help` — v2.1.326 changelog adds `/help <command>` for per-command help; official docs table not yet updated | ✋ ON HOLD (recurring since 2026-11-18 — official docs still do not reflect this change) |
+
+_No frontmatter or command drift (20 frontmatter fields, 99 built-in commands still in sync). Version badge bumped v2.1.335 → v2.1.336._
+
+---
+
+## [2026-12-05 11:04 AM PKT] Claude Code v2.1.337
+
+| # | Priority | Type | Action | Status |
+|---|----------|------|--------|--------|
+| 1 | LOW | Changed Argument | `/help` — v2.1.326 changelog adds `/help <command>` for per-command help; official docs table not yet updated | ✋ ON HOLD (recurring since 2026-11-18 — official docs still do not reflect this change) |
+
+_No frontmatter or command drift (20 frontmatter fields, 99 built-in commands still in sync). Version badge bumped v2.1.336 → v2.1.337._
+
+---
+
+## [2026-12-06 11:04 AM PKT] Claude Code v2.1.337
+
+| # | Priority | Type | Action | Status |
+|---|----------|------|--------|--------|
+| 1 | LOW | Changed Argument | `/help` — v2.1.326 changelog adds `/help <command>` for per-command help; official docs table not yet updated | ✋ ON HOLD (recurring since 2026-11-18 — official docs still do not reflect this change) |
+
+_No frontmatter or command drift (20 frontmatter fields, 99 built-in commands still in sync). Version badge date updated._
+
+---
+
+## [2026-12-07 11:04 AM PKT] Claude Code v2.1.337
+
+| # | Priority | Type | Action | Status |
+|---|----------|------|--------|--------|
+| 1 | LOW | Changed Argument | `/help` — v2.1.326 changelog adds `/help <command>` for per-command help; official docs table not yet updated | ✋ ON HOLD (recurring since 2026-11-18 — official docs still do not reflect this change) |
+
+_No frontmatter or command drift (20 frontmatter fields, 99 built-in commands still in sync). Version badge date updated._
+
+---
+
+## [2026-12-08 11:04 AM PKT] Claude Code v2.1.339
+
+| # | Priority | Type | Action | Status |
+|---|----------|------|--------|--------|
+| 1 | LOW | Changed Argument | `/help` — v2.1.326 changelog adds `/help <command>` for per-command help; official docs table not yet updated | ✋ ON HOLD (recurring since 2026-11-18 — official docs still do not reflect this change) |
+
+_No frontmatter or command drift (20 frontmatter fields, 99 built-in commands still in sync). Version badge bumped v2.1.337 → v2.1.339._
+
+---
+
+## [2026-12-09 11:04 AM PKT] Claude Code v2.1.340
+
+| # | Priority | Type | Action | Status |
+|---|----------|------|--------|--------|
+| 1 | LOW | Changed Argument | `/help` — v2.1.326 changelog adds `/help <command>` for per-command help; official docs table not yet updated | ✋ ON HOLD (recurring since 2026-11-18 — official docs still do not reflect this change) |
+
+_No frontmatter or command drift (20 frontmatter fields, 99 built-in commands still in sync). Version badge bumped v2.1.339 → v2.1.340._
+
+---
+
+## [2026-12-10 11:04 AM PKT] Claude Code v2.1.341
+
+No priority action items — report is fully in sync with official documentation (20 frontmatter fields, 99 built-in commands). Version badge bumped v2.1.340 → v2.1.341.
+
+---
+
+## [2026-12-11 11:04 AM PKT] Claude Code v2.1.345
+
+| # | Priority | Type | Action | Status |
+|---|----------|------|--------|--------|
+| 1 | LOW | Renamed Command | `/release-notes` → `/changelog` per v2.1.345 changelog — official docs table still lists `/release-notes`; when docs catch up, update row 41 to `/changelog` with alias `/release-notes` and note "shows what's new since your last update; supports search" | ✋ ON HOLD (changelog-only — official docs still list `/release-notes`; defer until docs catch up) |
+| 2 | LOW | Changed Argument | `/help` — v2.1.326 changelog adds `/help <command>` for per-command help; official docs table not yet updated | ✋ ON HOLD (recurring since 2026-11-18 — official docs still do not reflect this change) |
+
+_No frontmatter or command drift (20 frontmatter fields, 99 built-in commands still in sync). Version badge bumped v2.1.341 → v2.1.345._
+
+---
+
+## [2026-12-12 11:04 AM PKT] Claude Code v2.1.346
+
+| # | Priority | Type | Action | Status |
+|---|----------|------|--------|--------|
+| 1 | HIGH | Renamed Command | Rename `/release-notes` → `/changelog` at row #41 in Debug tag — official docs now show `/changelog` as primary with `/release-notes` as alias; description updated to "Browse and search the release notes for each version. Requires Claude Code v2.1.345 or later. Alias: `/release-notes`"; resolves ON HOLD from 2026-12-11 | ✅ COMPLETE (row #41 updated to `/changelog`; count unchanged at 99; version badge bumped v2.1.345 → v2.1.346) |
+| 2 | LOW | Changed Argument | `/help` — v2.1.326 changelog adds `/help <command>` for per-command help; official docs table not yet updated | ✋ ON HOLD (recurring since 2026-11-18 — official docs still do not reflect this change) |
+
+---
+
+## [2026-12-13 11:04 AM PKT] Claude Code v2.1.346
+
+No priority action items — report is fully in sync with official documentation (20 frontmatter fields, 99 built-in commands). Version badge date bumped Dec 12 → Dec 13, 2026.
+
+---
+
+## [2026-12-14 11:04 AM PKT] Claude Code v2.1.346
+
+No priority action items — report is fully in sync with official documentation (20 frontmatter fields, 99 built-in commands). Version badge date bumped Dec 13 → Dec 14, 2026.
+
+---
+
+## [2026-12-15 11:05 AM PKT] Claude Code v2.1.347
+
+| # | Priority | Type | Action | Status |
+|---|----------|------|--------|--------|
+| 1 | HIGH | New Command | Add `/tags [tag=value ...\|clear]` to Context tag — in Enterprise organizations, choose up to five admin tags for the session's usage; requires v2.1.345+, claude.ai sign-in, feature-flag fetching, and admin-configured tag with predefined values; not available in cloud sessions (count 99 → 100) | ✅ COMPLETE (added as row #35 in Context tag between /status and /usage; downstream rows 35–99 renumbered 36–100; count heading updated to 100) |
+| 2 | MED | Changed Description | Update `/design consent`, `/design revoke` — official docs now say "Manage your consent for Claude to access standalone Claude Design at claude.ai/design, which has closed" (site closed Dec 14, 2026) | ✅ COMPLETE (description updated at row #2 in Auth tag) |
+| 3 | MED | Changed Description | Update `/design-login` — official docs now say "which has closed" instead of "closes by December 14, 2026" (site closed Dec 14, 2026) | ✅ COMPLETE (closure phrase updated at row #3 in Auth tag) |
+| 4 | LOW | Changed Description | `/remote-control` — v2.1.347 changelog: `/remote-control <message>` turns Remote Control on and sends a message; `/remote-control off` turns it off; official docs row unchanged | ✋ ON HOLD (changelog-only — defer until official docs table reflects new syntax) |
+| 5 | LOW | Changed Argument | `/help` — v2.1.326 changelog adds `/help <command>` for per-command help; official docs table not yet updated | ✋ ON HOLD (recurring since 2026-11-18 — official docs still do not reflect this change) |
+
+---
+
+## [2026-12-16 11:04 AM PKT] Claude Code v2.1.348
+
+| # | Priority | Type | Action | Status |
+|---|----------|------|--------|--------|
+| 1 | HIGH | New Command | Add `/buddy` to Config tag — virtual pet feature Dec 15–Jan 3 UTC, requires Pro/Max/Ultra, v2.1.347+ in terminal fullscreen (count 100 → 101) | ✅ COMPLETE (added as #10 in Config tag; downstream rows 10–100 renumbered 11–101; count heading updated to 101) |
+| 2 | MED | Changed Argument | Update `/review` — add `[--include-nits] [--include-pre-existing]` flags; v2.1.348 hides minor/pre-existing findings on Opus 5.5 and Fable below max effort | ✅ COMPLETE (signature updated at #68 in Project tag) |
+| 3 | MED | Changed Description | Update `/plan` — changed from "Enter plan mode directly from the prompt" to "Have Claude write a plan before it starts the work, in plan mode or a sidebar" | ✅ COMPLETE (description updated at #64 in Model tag) |
+| 4 | LOW | Changed Description | Update `/design-login` — ending updated: removed migration guide link, now "which has closed. Claude can still ask for it while you sync to a design system that moved" | ✅ COMPLETE (description updated at #3 in Auth tag) |
+| 5 | LOW | Changed Argument | `/help` — v2.1.326 changelog adds `/help <command>` for per-command help; official docs table not yet updated | ✋ ON HOLD (recurring since 2026-11-18 — official docs still do not reflect this change) |
+| 6 | LOW | Changed Description | `/remote-control` — v2.1.347 changelog adds `/remote-control <message>` and `/remote-control off` syntax; official docs row not yet updated | ✋ ON HOLD (recurring from 2026-12-15 — official docs still do not reflect this change) |
+| 7 | LOW | Changed Description | `/autocompact` — per-model saving feature (v2.1.288 changelog) not yet in official docs table | ✋ ON HOLD (recurring since 2026-10-03 — official docs table still not updated; defer until docs catch up) |
